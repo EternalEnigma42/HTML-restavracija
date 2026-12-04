@@ -192,3 +192,40 @@ form button {
         width: calc(50% - 5px);
     }
 }
+/* ---------- izbira hrane v rezervaciji (košarica v piškotku) ---------- */
+
+form button.plus,
+form button.minus {
+    align-self: auto;
+    margin: 0 4px;
+    padding: 4px 10px;
+}
+
+#jedi {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.jed {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background-color: #dac6ee;
+    border-radius: 4px;
+    padding: 8px 12px;
+}
+
+.kolicina-kontrola {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.kolicina {
+    min-width: 24px;
+    text-align: center;
+    font-weight: bold;
+}
